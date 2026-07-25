@@ -1,5 +1,77 @@
 # ¡Hola! Soy Marcelo Esquivel Tapia 👋
 
+**Ingeniero en Informática · Desarrollo de software a medida · Bases de datos · Infraestructura TI**
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+13+ años construyendo software a medida y sosteniendo la plataforma tecnológica de una institución crítica. Diez de esos años en un **hospital de alta complejidad** (más de 260.000 beneficiarios): sistemas clínicos y administrativos en **Laravel/PHP sobre MySQL**, con datos sensibles, trazabilidad y control de acceso por perfiles, además de la administración de la plataforma institucional: **Windows Server, Active Directory, respaldos y recuperación, redes y cerca de 1.000 estaciones de trabajo**.
+
+> *Computer Engineer, 13+ years. A decade building custom clinical and administrative systems in Laravel/PHP + MySQL for a high-complexity public hospital, and running its IT platform (~1,000 workstations, servers and networks).*
+
+---
+
+## 🏥 Sistemas clínicos y hospitalarios — Hospital Regional de Copiapó (2012–2022)
+
+Software a medida en **Laravel (PHP) y MySQL** con lógica de negocio clínica real, trazabilidad y manejo de datos sensibles:
+
+- **📋 Epicrisis Médica** — resumen clínico obligatorio en el alta de **todo** paciente hospitalizado; miles de registros acumulados y en uso diario.
+- **💉 Solicitud de Anestesia Epidural** — canaliza todas las solicitudes de anestesia obstétrica; **integrado con otros sistemas del hospital** para obtener automáticamente la información del paciente.
+- **🎫 Panel de Atención de SOME** — toma y llamado de números en los policlínicos: **~700 atenciones diarias, de lunes a viernes**.
+- **🦴 Trazabilidad de Banco de Huesos** — trazabilidad completa del tejido óseo, desde su extracción hasta su colocación en pabellón.
+- **🎓 Portal de Prácticas Universitarias** — plataforma web donde las universidades solicitan cupos y permisos para que sus estudiantes realicen prácticas en el hospital.
+
+**En paralelo — administración de la plataforma tecnológica institucional:** servidores **Windows Server**, **Active Directory**, **respaldos y recuperación de sistemas críticos**, redes y ~1.000 estaciones de trabajo, asegurando la continuidad operacional del hospital. Además, levantamiento de procesos con las áreas usuarias y reportería de gestión para la dirección.
+
+> El código de estos sistemas pertenece a la institución y vive en su red interna, por lo que no puede publicarse — con gusto explico la arquitectura y las decisiones técnicas en una entrevista.
+
+---
+
+## 🚀 Aplicaciones propias en producción
+
+> Repositorios privados por contener lógica y datos de clientes reales — puedo mostrar el código en una entrevista.
+
+### ⏱️ Timecard — Eli Dill Painting (Canadá)
+**[app.elidillpainting.ca](https://app.elidillpainting.ca)** · en producción
+
+Registro de horas trabajadas por día y por obra. Los trabajadores marcan desde el celular y la administración controla **presupuesto vs. horas reales**. Modelo de datos en PostgreSQL con procedimientos que exponen solo las columnas permitidas según el rol, monitoreo de errores en producción y despliegue continuo.
+
+`PostgreSQL` `Control de acceso por rol` `Next.js` `Monitoreo (Sentry)` `CI/CD` `PWA móvil`
+
+### 👷 Spani-App — Gestión de personal en terreno
+
+Workforce management: **clock in/out, 6 roles con permisos a nivel de fila según asignación de obra, integración con Sage (contabilidad), procesos programados y actualización en tiempo real**. Flujo de trabajo profesional: ramas y PRs, pruebas E2E automatizadas y ambientes de demo.
+
+`PostgreSQL (RLS)` `Integración contable` `Procesos programados` `Pruebas E2E (Playwright)` `Next.js`
+
+---
+
+## ⚙️ Automatización e integración de procesos
+
+Levanto procesos con las áreas usuarias y los convierto en sistemas: integración entre aplicaciones vía **APIs REST**, digitalización de tareas manuales, reportería automática y flujos asistidos por IA.
+
+---
+
+## 🧰 Herramientas del día a día
+
+`Git/GitHub` · `Linux` · `Sentry` · `Playwright` · `Supabase` · `Vercel` · `n8n` · `Claude (Anthropic)`
+
+---
+
+## 📫 Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-marcelo--esquivel--ti-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marcelo-esquivel-ti)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.esquivel.tapia@gmail.com)
+
+📍 Chile (La Serena / remoto)
+# ¡Hola! Soy Marcelo Esquivel Tapia 👋
+
 **Ingeniero en Informática · Desarrollo Full-Stack · Sistemas clínicos y de gestión · Automatización con IA**
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
